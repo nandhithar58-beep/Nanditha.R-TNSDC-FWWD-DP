@@ -1,0 +1,457 @@
+/* General Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+}
+
+/* Background */
+
+body {
+
+  background: linear-gradient(135deg, #2e003e, #3d0066, #5c0099); /* God's purple shades */
+
+  color: #f2e6ff;
+
+  line-height: 1.6;
+
+}
+
+/* Header */
+
+header {
+
+  text-align: center;
+
+  padding: 30px 20px;
+
+  background: rgba(0, 0, 0, 0.3);
+
+}
+
+header h1 {
+
+  font-size: 2rem;
+
+  color: #d9b3ff; /* soft purple accent */
+
+}
+
+header .tagline {
+
+  margin-top: 8px;
+
+  font-size: 1rem;
+
+  color: #f0dfff;
+
+}
+
+header nav {
+
+  margin-top: 12px;
+
+}
+
+header nav a {
+
+  margin: 0 12px;
+
+  text-decoration: none;
+
+  color: #f2e6ff;
+
+  font-weight: bold;
+
+}
+
+header nav a:hover {
+
+  color: #d9b3ff;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 40px 20px;
+
+  max-width: 900px;
+
+  margin: auto;
+
+}
+
+section h2 {
+
+  margin-bottom: 15px;
+
+  font-size: 1.6rem;
+
+  color: #e0b3ff;
+
+  border-bottom: 2px solid #b366ff;
+
+  display: inline-block;
+
+  padding-bottom: 5px;
+
+}
+
+/* Achievements */
+
+#achievements ul {
+
+  list-style: none;
+
+}
+
+#achievements li {
+
+  background: rgba(255, 255, 255, 0.05);
+
+  margin: 8px 0;
+
+  padding: 10px;
+
+  border-radius: 6px;
+
+  border-left: 4px solid #b366ff;
+
+}
+
+/* Skills */
+
+.skills-container {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+}
+
+.skills-container span {
+
+  background: rgba(255, 255, 255, 0.1);
+
+  padding: 8px 12px;
+
+  border-radius: 18px;
+
+  font-size: 0.9rem;
+
+  color: #f2e6ff;
+
+  border: 1px solid #a64dff;
+
+}
+
+/* Contact */
+
+.contact-form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  max-width: 400px;
+
+  margin: auto;
+
+}
+
+.contact-form input,
+
+.contact-form textarea {
+
+  padding: 10px;
+
+  border: 1px solid #a64dff;
+
+  border-radius: 6px;
+
+  background: rgba(0, 0, 0, 0.3);
+
+  color: #f2e6ff;
+
+}
+
+.contact-form button {
+
+  padding: 10px;
+
+  background: #a64dff;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 6px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+}
+
+.contact-form button:hover {
+
+  background: #9933ff;
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  padding: 15px;
+
+  font-size: 0.85rem;
+
+  background: rgba(0, 0, 0, 0.4);
+
+  margin-top: 20px;
+
+}/* General Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+}
+
+/* Background */
+
+body {
+
+  background: linear-gradient(135deg, #2e003e, #3d0066, #5c0099); /* God's purple shades */
+
+  color: #f2e6ff;
+
+  line-height: 1.6;
+
+}
+
+/* Header */
+
+header {
+
+  text-align: center;
+
+  padding: 30px 20px;
+
+  background: rgba(0, 0, 0, 0.3);
+
+}
+
+header h1 {
+
+  font-size: 2rem;
+
+  color: #d9b3ff; /* soft purple accent */
+
+}
+
+header .tagline {
+
+  margin-top: 8px;
+
+  font-size: 1rem;
+
+  color: #f0dfff;
+
+}
+
+header nav {
+
+  margin-top: 12px;
+
+}
+
+header nav a {
+
+  margin: 0 12px;
+
+  text-decoration: none;
+
+  color: #f2e6ff;
+
+  font-weight: bold;
+
+}
+
+header nav a:hover {
+
+  color: #d9b3ff;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 40px 20px;
+
+  max-width: 900px;
+
+  margin: auto;
+
+}
+
+section h2 {
+
+  margin-bottom: 15px;
+
+  font-size: 1.6rem;
+
+  color: #e0b3ff;
+
+  border-bottom: 2px solid #b366ff;
+
+  display: inline-block;
+
+  padding-bottom: 5px;
+
+}
+
+/* Achievements */
+
+#achievements ul {
+
+  list-style: none;
+
+}
+
+#achievements li {
+
+  background: rgba(255, 255, 255, 0.05);
+
+  margin: 8px 0;
+
+  padding: 10px;
+
+  border-radius: 6px;
+
+  border-left: 4px solid #b366ff;
+
+}
+
+/* Skills */
+
+.skills-container {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+}
+
+.skills-container span {
+
+  background: rgba(255, 255, 255, 0.1);
+
+  padding: 8px 12px;
+
+  border-radius: 18px;
+
+  font-size: 0.9rem;
+
+  color: #f2e6ff;
+
+  border: 1px solid #a64dff;
+
+}
+
+/* Contact */
+
+.contact-form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  max-width: 400px;
+
+  margin: auto;
+
+}
+
+.contact-form input,
+
+.contact-form textarea {
+
+  padding: 10px;
+
+  border: 1px solid #a64dff;
+
+  border-radius: 6px;
+
+  background: rgba(0, 0, 0, 0.3);
+
+  color: #f2e6ff;
+
+}
+
+.contact-form button {
+
+  padding: 10px;
+
+  background: #a64dff;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 6px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+}
+
+.contact-form button:hover {
+
+  background: #9933ff;
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  padding: 15px;
+
+  font-size: 0.85rem;
+
+  background: rgba(0, 0, 0, 0.4);
+
+  margin-top: 20px;
+
+}
